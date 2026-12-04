@@ -87,13 +87,29 @@ I'm a **GIS Specialist at Esri Rwanda** and a junior urban planner with a BSc (H
 <sub>🔄 Updated automatically every 6 hours. New public repos appear and deleted ones disappear on their own.</sub>
 
 <!-- REPOS:START -->
-_This list fills in automatically after the first workflow run._
+| Project | What it does | Language | ⭐ |
+| --- | --- | --- | --- |
+| [**EAC_University_ArcGIS_Presentation**](https://github.com/Gisa-Gy/EAC_University_ArcGIS_Presentation) | Integrating Esri's ArcGIS Ecosystem into Teaching, Research and Professional Practice | HTML | 0 |
+| [**Sebeya-flood-landslide-report**](https://github.com/Gisa-Gy/Sebeya-flood-landslide-report) | Integrated GIS-Based Flood and Landslide Susceptibility and Exposure Assessment for Building Back Better in the Sebeya Catchment, Rwanda | HTML | 0 |
+| [**User-Guide-page**](https://github.com/Gisa-Gy/User-Guide-page) | Everything in this hub follows one case, from the moment a change is spotted on satellite imagery to the day the case is closed. This page explains that path and which screen belongs to your role. | HTML | 0 |
+| [**Delivery-Route-Supply-Management-Platform**](https://github.com/Gisa-Gy/Delivery-Route-Supply-Management-Platform) | — | — | 0 |
+| [**QGIS-Automation-with-Python-PyQGIS-**](https://github.com/Gisa-Gy/QGIS-Automation-with-Python-PyQGIS-) | A step-by-step tutorial for automating GIS workflows in QGIS using the Python Console — from loading data and running queries to spatial analysis and automated map export, using Rwanda open datasets. | HTML | 0 |
+| [**Poverty-Analysis-Dashboard**](https://github.com/Gisa-Gy/Poverty-Analysis-Dashboard) | — | HTML | 0 |
+| [**Rwanda-Weather-Climate-Trend-Analysis-2015-2025-**](https://github.com/Gisa-Gy/Rwanda-Weather-Climate-Trend-Analysis-2015-2025-) | esearch workflow for analysing a decade of rainfall and temperature across Rwanda using Google Earth Engine, then bringing those layers into QGIS | HTML | 0 |
+| [**Rwanda-Land-Use-Land-Cover-ESA-WorldCover-2020-2021-**](https://github.com/Gisa-Gy/Rwanda-Land-Use-Land-Cover-ESA-WorldCover-2020-2021-) | An ESA WorldCover 2020 map for Rwanda, an ESA WorldCover 2021 map, a binary change layer showing where the class shifted between the two years, area-by-class bar charts for both years, and a published Earth Engine App titled Rwanda ESA WorldCover Explorer. | HTML | 0 |
+| [**vegetation-change-analysis-of-Rwanda**](https://github.com/Gisa-Gy/vegetation-change-analysis-of-Rwanda) | vegetation change analysis of Rwanda (2020–2025) using Google Earth Engine | HTML | 0 |
+| [**Route-Navigation-App**](https://github.com/Gisa-Gy/Route-Navigation-App) | A lightweight web GIS route-planning application. Interactive Leaflet map with three tools that share one map | JavaScript | 0 |
+| [**-UoK-AIFMS-AI-Student-Feedback-Management-System**](https://github.com/Gisa-Gy/-UoK-AIFMS-AI-Student-Feedback-Management-System) | AIFMS gives every University of Kigali student a single, transparent channel to submit complaints and feedback Management System. | HTML | 0 |
+| [**Liquid-Tree-Project-PBR-**](https://github.com/Gisa-Gy/Liquid-Tree-Project-PBR-) | A web platform showcasing the Liquid Tree (Spirulina Bioreactor)  initiative in Kigali, Rwanda — combining green innovation,  air purification, and urban sustainability | HTML | 0 |
+| [**GISA-Yasir-Portifolio**](https://github.com/Gisa-Gy/GISA-Yasir-Portifolio) | GISA Yasir Portifolio Development | HTML | 0 |
+| [**Project-Trackor-App**](https://github.com/Gisa-Gy/Project-Trackor-App) | A modern, single-file Project Tracking platform for GIS & company project portfolios — built with HTML, CSS, and JavaScript, ready for GitHub Pages. | HTML | 0 |
+| [**Inspection**](https://github.com/Gisa-Gy/Inspection) | — | HTML | 0 |
 <!-- REPOS:END -->
 
 ## 🤝 Contributing to
 
 <!-- CONTRIB:START -->
-_This list fills in automatically after the first workflow run._
+_No public contributions to other repositories yet._
 <!-- CONTRIB:END -->
 
 <p align="right"><a href="https://github.com/Gisa-Gy?tab=repositories">See all repositories →</a></p>
