@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Animated satellite change detection illustration">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1A1F"/><stop offset="1" stop-color="#0D2428"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FE3D6" stop-opacity="0"/><stop offset="1" stop-color="#7FE3D6" stop-opacity="0.45"/></linearGradient>
+<pattern id="terrain" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#23362B"/><circle cx="4" cy="5" r="2" fill="#2C4636"/><circle cx="11" cy="10" r="1.6" fill="#1D3026"/></pattern>
+<clipPath id="tileB"><rect x="630" y="70" width="520" height="260" rx="6"/></clipPath>
+</defs>
+<rect width="1200" height="380" rx="18" fill="url(#bg)"/>
+<text x="50" y="42" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#E6F4F1">Satellite change detection</text>
+<text x="318" y="42" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8FB3B5">deep-learning building change detection for inspection monitoring</text>
+<rect x="50" y="70" width="520" height="260" rx="6" fill="url(#terrain)" stroke="#7FE3D6" stroke-opacity="0.5"/>
+<path d="M50 200 H570" stroke="#5B5F55" stroke-width="10"/><path d="M284 96 V330" stroke="#5B5F55" stroke-width="8"/>
+<path d="M50 200 H570" stroke="#C9C3A6" stroke-width="1" stroke-dasharray="8 8"/>
+<rect x="70" y="104" width="30" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="126" y="104" width="30" height="27" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="182" y="104" width="34" height="26" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="238" y="104" width="31" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="294" y="104" width="29" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="350" y="104" width="30" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="518" y="104" width="28" height="25" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="126" y="160" width="24" height="27" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="182" y="160" width="30" height="19" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="238" y="160" width="25" height="21" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="294" y="160" width="34" height="25" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="350" y="160" width="31" height="21" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="406" y="160" width="32" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="462" y="160" width="32" height="19" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="518" y="160" width="26" height="24" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="294" y="226" width="25" height="26" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="350" y="226" width="23" height="27" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="462" y="226" width="35" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="518" y="226" width="22" height="28" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="70" y="282" width="25" height="18" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="126" y="282" width="33" height="24" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="182" y="282" width="31" height="28" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="238" y="282" width="32" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="294" y="282" width="26" height="23" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="350" y="282" width="28" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="462" y="282" width="33" height="19" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="518" y="282" width="29" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="50" y="70" width="520" height="26" fill="#000" fill-opacity="0.45"/>
+<text x="62" y="88" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#E6F4F1">BEFORE</text>
+<text x="558" y="88" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#B9D3D2">T1</text>
+<rect x="630" y="70" width="520" height="260" rx="6" fill="url(#terrain)" stroke="#7FE3D6" stroke-opacity="0.5"/>
+<path d="M630 200 H1150" stroke="#5B5F55" stroke-width="10"/><path d="M864 96 V330" stroke="#5B5F55" stroke-width="8"/>
+<path d="M630 200 H1150" stroke="#C9C3A6" stroke-width="1" stroke-dasharray="8 8"/>
+<rect x="650" y="104" width="30" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="706" y="104" width="30" height="27" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="762" y="104" width="34" height="26" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="818" y="104" width="31" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="874" y="104" width="29" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="930" y="104" width="30" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1098" y="104" width="28" height="25" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="706" y="160" width="24" height="27" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="762" y="160" width="30" height="19" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="818" y="160" width="25" height="21" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="874" y="160" width="34" height="25" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="930" y="160" width="31" height="21" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="986" y="160" width="32" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1042" y="160" width="32" height="19" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1098" y="160" width="26" height="24" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="874" y="226" width="25" height="26" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="930" y="226" width="23" height="27" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1042" y="226" width="35" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1098" y="226" width="22" height="28" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="650" y="282" width="25" height="18" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="706" y="282" width="33" height="24" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="762" y="282" width="31" height="28" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="818" y="282" width="32" height="22" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="874" y="282" width="26" height="23" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="930" y="282" width="28" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1042" y="282" width="33" height="19" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="1098" y="282" width="29" height="30" fill="#B9B2A0" stroke="#6E6A5E"/>
+<rect x="818" y="226" width="33" height="20" fill="#D8C9A8" stroke="#6E6A5E"/>
+<rect x="986" y="104" width="28" height="28" fill="#D8C9A8" stroke="#6E6A5E"/>
+<rect x="986" y="282" width="28" height="19" fill="#D8C9A8" stroke="#6E6A5E"/>
+<rect x="650" y="226" width="28" height="24" fill="#D8C9A8" stroke="#6E6A5E"/>
+<rect x="1042" y="104" width="25" height="18" fill="#D8C9A8" stroke="#6E6A5E"/>
+<rect x="706" y="226" width="26" height="27" fill="#D8C9A8" stroke="#6E6A5E"/>
+<rect x="630" y="70" width="520" height="26" fill="#000" fill-opacity="0.45"/>
+<text x="642" y="88" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#E6F4F1">AFTER</text>
+<text x="1138" y="88" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#B9D3D2">T2</text>
+<g transform="translate(590,200)"><circle r="18" fill="#0D2428" stroke="#7FE3D6"/><path d="M-7,-6 L5,0 L-7,6" fill="none" stroke="#7FE3D6" stroke-width="2.5"/></g>
+<g clip-path="url(#tileB)">
+<rect x="560" y="70" width="70" height="260" fill="url(#scan)"><animate attributeName="x" values="560;1150;1150" keyTimes="0;0.7;1" dur="8s" repeatCount="indefinite"/></rect>
+<rect x="628" y="70" width="2" height="260" fill="#7FE3D6"><animate attributeName="x" values="628;1150;1150" keyTimes="0;0.7;1" dur="8s" repeatCount="indefinite"/></rect>
+</g>
+<g opacity="0"><rect x="814" y="222" width="41" height="28" fill="none" stroke="#FF5A5F" stroke-width="2"/><text x="814" y="219" font-family="Consolas,'Courier New',monospace" font-size="9" fill="#FF8A8D">new 0.9</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.253;0.273;0.95;1" dur="8s" repeatCount="indefinite"/></g>
+<g opacity="0"><rect x="982" y="100" width="36" height="36" fill="none" stroke="#FF5A5F" stroke-width="2"/><text x="982" y="97" font-family="Consolas,'Courier New',monospace" font-size="9" fill="#FF8A8D">new 0.9</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.479;0.499;0.95;1" dur="8s" repeatCount="indefinite"/></g>
+<g opacity="0"><rect x="982" y="278" width="36" height="27" fill="none" stroke="#FF5A5F" stroke-width="2"/><text x="982" y="275" font-family="Consolas,'Courier New',monospace" font-size="9" fill="#FF8A8D">new 0.9</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.479;0.499;0.95;1" dur="8s" repeatCount="indefinite"/></g>
+<g opacity="0"><rect x="646" y="222" width="36" height="32" fill="none" stroke="#FF5A5F" stroke-width="2"/><text x="646" y="219" font-family="Consolas,'Courier New',monospace" font-size="9" fill="#FF8A8D">new 0.9</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.027;0.047;0.95;1" dur="8s" repeatCount="indefinite"/></g>
+<g opacity="0"><rect x="1038" y="100" width="33" height="26" fill="none" stroke="#FF5A5F" stroke-width="2"/><text x="1038" y="97" font-family="Consolas,'Courier New',monospace" font-size="9" fill="#FF8A8D">new 0.9</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.555;0.575;0.95;1" dur="8s" repeatCount="indefinite"/></g>
+<g opacity="0"><rect x="702" y="222" width="34" height="35" fill="none" stroke="#FF5A5F" stroke-width="2"/><text x="702" y="219" font-family="Consolas,'Courier New',monospace" font-size="9" fill="#FF8A8D">new 0.9</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.102;0.122;0.95;1" dur="8s" repeatCount="indefinite"/></g>
+<text x="50" y="358" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#8FB3B5">model: building change detection  ·  output: flagged structures → inspection dashboard</text>
+<g><circle cx="1080" cy="354" r="5" fill="#FF5A5F"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="1094" y="358" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#FF8A8D">6 flagged</text></g>
+<text x="1176" y="24" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5F8486">Illustration of the workflow, not real imagery</text>
+</svg>
